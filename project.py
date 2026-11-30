@@ -1,10 +1,10 @@
 print("Shopping Bill")
 
-shoes = float(input("Enter shoes price: "))
-clothes = float(input("Enter clothes price: "))
-smartphone = float(input("Enter smartphone price: "))
-smartwatch = float(input("Enter smartwatch price: "))
-speaker = float(input("Enter Bluetooth speaker price: "))
+shoes = 1500
+clothes = 1000
+smartphone = 12000
+smartwatch = 2500
+speaker = 1500
 
 total = shoes + clothes + smartphone + smartwatch + speaker
 
@@ -15,4 +15,6 @@ print("Smartphone:", smartphone)
 print("Smartwatch:", smartwatch)
 print("Bluetooth Speaker:", speaker)
 
+print("-------------------------")
 print("Total Amount:", total)
+print("Thank you for shopping!")
